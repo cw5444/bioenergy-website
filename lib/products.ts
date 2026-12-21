@@ -102,4 +102,4 @@ export const categories: { key: "all" | ProductCategory; label: string }[] = [
 
 export function getProductById(id: string): Product | undefined {
   return products.find((p) => p.id === id);
-
+}

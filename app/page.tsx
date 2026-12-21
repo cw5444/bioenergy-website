@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect, useRef } from "react";
+import { products, categories } from "@/lib/products";
 
 export default function Home() {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
@@ -56,47 +57,14 @@ export default function Home() {
     }
   };
 
-  const products = [
-    { id: "enz01", cat: "enzyme", name: "Cellulase", src: "Woody biomass, Agricultural waste, Textile waste", desc: "Industrial/Food Grade 효소 생산 라인. 다당류 분해 목적." },
-    { id: "enz02", cat: "enzyme", name: "Pectinase", src: "Fruit/vegetable wastes, Onion, Cruciferous vegetable", desc: "펙틴 분해 효소 생산. 바이오슈가/정제 공정 연계 가능." },
-    { id: "bio01", cat: "biosugar", name: "Mannose", src: "Onion, Cruciferous vegetable, Bamboo", desc: "효소 전환/당화 기반 단당류 라인." },
-    { id: "bio02", cat: "biosugar", name: "Xylose", src: "Bamboo, Rice husk, Rice straw, Hardwoods, Softwoods", desc: "목질계/농산계 바이오매스 유래 당." },
-    { id: "bio03", cat: "biosugar", name: "Glucose", src: "Onion, Bamboo, Rice husk, Rice straw, Paper, Textile waste, Woods, Agricultural waste", desc: "C6 당, 바이오에탄올/플랫폼 케미컬 전구체." },
-    { id: "bio04", cat: "biosugar", name: "Fructose", src: "Onion, Mandarin, Cruciferous vegetable wastes", desc: "과당류, 식품/원료용 검토 가능." },
-    { id: "bio05", cat: "biosugar", name: "Biosugar (혼합 당)", src: "Mannose, Xylose, Glucose, Fructose 조합", desc: "원료 소스에 따라 당 조성이 달라지는 당화 산물." },
-    { id: "bioeth01", cat: "bioethanol", name: "Bioethanol", src: "Onion, Bamboo, Rice husk, Rice straw, Papers, Textile waste, Woods, Agricultural waste", desc: "다당류 당화 후 발효 기반 바이오연료 라인." },
-    { id: "rare01", cat: "raresugar", name: "Allulose / Psicose", src: "Rice straw, Rice husk, Cruciferous vegetable wastes", desc: "희귀당 라인. 저칼로리 당 대체 검토." },
-    { id: "rare02", cat: "raresugar", name: "Tagatose", src: "Agar", desc: "희귀당, Agar 유래 연계 검토." },
-    { id: "rare03", cat: "raresugar", name: "Xylulose", src: "Bamboo", desc: "희귀당, 대나무계 원료 연계." },
-    { id: "oligo01", cat: "oligo", name: "Manno-oligosaccharide (MOS)", src: "Locust bean Gum, Guar Gum, Konjac", desc: "프리바이오틱스/올리고당 계열 제품." },
-    { id: "oligo02", cat: "oligo", name: "Xylo-oligosaccharide (XOS)", src: "Bamboo, Rice husk", desc: "목질계/농산계 유래 자일로올리고당 라인." },
-    { id: "oligo03", cat: "oligo", name: "Chito-oligosaccharide (COS)", src: "Chitin/Chitosan 계열 원료", desc: "올리고당/기능성 소재 검토용." },
-    { id: "plat01", cat: "platform", name: "Lactic acid", src: "Textile waste, Onion, Bamboo, Rice husk, Rice straw, Paper, Agricultural waste", desc: "플랫폼 케미컬, 생분해/발효 연계 원료." },
-    { id: "plat02", cat: "platform", name: "Polyol – Sorbitol", src: "Onion", desc: "당 알코올 계열, Onion 연계 가능." },
-    { id: "plat03", cat: "platform", name: "Polyol – Xylitol", src: "Bamboo", desc: "당 알코올 계열, Bamboo 연계 가능." },
-    { id: "plat04", cat: "platform", name: "HMF", src: "Cellulose/Hemicellulose 유래 당, Bamboo, Rice husk, Rice straw 등", desc: "화학 전환 중간체, 플랫폼 화합물." },
-    { id: "bioact01", cat: "bioactive", name: "Quercetin", src: "Onion, Cruciferous vegetable", desc: "플라보노이드계 바이오액티브." },
-    { id: "bioact02", cat: "bioactive", name: "Concanavalin A (ConA)", src: "종자/콩과 유래 단백질 계열 검토", desc: "렉틴 계열 바이오액티브." },
-    { id: "bioact03", cat: "bioactive", name: "Hesperidin", src: "Mandarin, Citrus 계열", desc: "플라바논 배당체 계열." },
-    { id: "etc01", cat: "etc", name: "Bio-Pack", src: "제품 패키징/패키지 제안 라인", desc: "바이오 제품 연계 포장/패키지 구성 검토." },
-  ];
+
 
   const filteredProducts =
     activeCat === "all"
       ? products
       : products.filter((p) => p.cat === activeCat);
 
-  const categories = [
-    { key: "all", label: "전체" },
-    { key: "enzyme", label: "Enzyme Production" },
-    { key: "biosugar", label: "Biosugar" },
-    { key: "bioethanol", label: "Biofuel / Bioethanol" },
-    { key: "raresugar", label: "Rare Sugars" },
-    { key: "oligo", label: "Oligosaccharide (Prebiotics)" },
-    { key: "platform", label: "Platform Chemicals" },
-    { key: "bioactive", label: "Bioactive Compounds" },
-    { key: "etc", label: "ETC" },
-  ];
+  
 
   const ugandaCards = [
     {

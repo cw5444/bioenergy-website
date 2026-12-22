@@ -10,7 +10,7 @@ export default function Home() {
   const [status, setStatus] = useState("");
   const [selectedImg, setSelectedImg] = useState<string | null>(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [activeCat, setActiveCat] = useState("all");
+  const [activeCat, setActiveCat] = useState("oligo");
 
   const menuRef = useRef<HTMLDivElement | null>(null);
   const hamburgerRef = useRef<HTMLButtonElement | null>(null);

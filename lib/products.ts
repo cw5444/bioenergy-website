@@ -47,7 +47,36 @@ export const products: Product[] = [
   { id: "rare01", cat: "raresugar", name: "Allulose / Psicose", src: "Rice straw, Rice husk, Cruciferous vegetable wastes", desc: "희귀당 라인. 저칼로리 당 대체 검토." },
   { id: "rare02", cat: "raresugar", name: "Tagatose", src: "Agar", desc: "희귀당, Agar 유래 연계 검토." },
   { id: "rare03", cat: "raresugar", name: "Xylulose", src: "Bamboo", desc: "희귀당, 대나무계 원료 연계." },
-  { id: "oligo01", cat: "oligo", name: "Manno-oligosaccharide (MOS)", src: "Locust bean Gum, Guar Gum, Konjac", desc: "프리바이오틱스/올리고당 계열 제품." },
+  {
+    id: "oligo01",
+    cat: "oligo",
+    name: "Manno-oligosaccharide (MOS)",
+    src: "Locust bean Gum, Guar Gum, Konjac",
+    desc: "프리바이오틱스/올리고당 계열 제품.",
+    detail: {
+      summary:
+        "MOS는 만난(mannan) 계열 다당류를 효소로 분해해 얻는 저분자 만노올리고당입니다. 장내 유익균의 먹이가 되는 프리바이오틱스 소재로, 면역 관련 기능성 소재로도 검토되고 있습니다.",
+      sections: [
+        {
+          title: "원료",
+          body: "로커스트빈 검(Locust bean gum): 콩과 식물 씨앗에서 얻는 만난 다당류입니다.\n구아 검(Guar gum): 구아콩에서 얻으며 만난 함량이 높습니다.\n곤약(Konjac): 곤약감자의 글루코만난을 원료로 활용할 수 있습니다.",
+        },
+        {
+          title: "생산 공정",
+          body: "1. 전처리: 원료에서 만난 다당류를 추출하고 불순물을 제거합니다.\n2. 효소 가수분해: 만나네이스(mannanase)로 만난을 올리고당으로 분해합니다.\n3. 정제·농축: 목적 크기의 MOS를 분리하고 농축합니다.\n4. 건조·제품화: 분말 또는 액상으로 가공합니다.",
+        },
+        {
+          title: "주요 특징",
+          body: "장내 유익균 증식에 도움을 줄 수 있습니다.\n수용성 식이섬유로서 가공 조건에서 비교적 안정적입니다.\n소화 효소에 잘 분해되지 않아 열량 기여가 낮은 편입니다.",
+        },
+        {
+          title: "활용 분야",
+          body: "기능성 식품 및 건강기능 보조 소재\n유산균 음료, 발효식품 첨가제\n사료 첨가제\n화장품 원료 연구",
+        },
+      ],
+    },
+  },
+
   {
     id: "oligo02",
     cat: "oligo",
@@ -77,7 +106,35 @@ export const products: Product[] = [
       ],
     },
   },
-  { id: "oligo03", cat: "oligo", name: "Chito-oligosaccharide (COS)", src: "Chitin/Chitosan 계열 원료", desc: "올리고당/기능성 소재 검토용." },
+  {
+    id: "oligo03",
+    cat: "oligo",
+    name: "Chito-oligosaccharide (COS)",
+    src: "Chitin/Chitosan 계열 원료",
+    desc: "올리고당/기능성 소재 검토용.",
+    detail: {
+      summary:
+        "COS는 키틴·키토산을 효소 또는 가수분해로 분해해 얻는 저분자 키토올리고당입니다. 수용성이 높아 식품과 화장품 등 기능성 소재로 검토되고 있습니다.",
+      sections: [
+        {
+          title: "원료",
+          body: "갑각류(새우, 게 등) 껍질 유래 키틴: 가공 부산물을 활용할 수 있습니다.\n키토산: 키틴을 탈아세틸화해 얻는 원료로 수용성 가공에 유리합니다.\n해양 부산물을 활용해 폐기물을 줄이고 자원 가치를 높입니다.",
+        },
+        {
+          title: "생산 공정",
+          body: "1. 전처리: 원료에서 단백질·무기물을 제거해 키틴·키토산을 분리합니다.\n2. 효소 가수분해: 키토사네이스(chitosanase) 등으로 분해해 올리고당을 얻습니다.\n3. 정제·농축: 목적 크기의 COS를 분리하고 농축합니다.\n4. 건조·제품화: 분말 또는 액상으로 가공합니다.",
+        },
+        {
+          title: "주요 특징",
+          body: "수용성이 높아 다양한 제형에 적용하기 쉽습니다.\n양이온성 특성으로 기능성 소재 연구가 활발합니다.\n보습·항균 등 피부 관련 기능에 대한 연구가 진행되고 있습니다.",
+        },
+        {
+          title: "활용 분야",
+          body: "기능성 식품 및 건강기능 보조 소재\n화장품 원료(보습·피부 컨디셔닝 목적)\n식품 보존 및 기능성 첨가제 연구\n의약 및 바이오 소재 연구",
+        },
+      ],
+    },
+  },
   { id: "plat01", cat: "platform", name: "Lactic acid", src: "Textile waste, Onion, Bamboo, Rice husk, Rice straw, Paper, Agricultural waste", desc: "플랫폼 케미컬, 생분해/발효 연계 원료." },
   { id: "plat02", cat: "platform", name: "Polyol – Sorbitol", src: "Onion", desc: "당 알코올 계열, Onion 연계 가능." },
   { id: "plat03", cat: "platform", name: "Polyol – Xylitol", src: "Bamboo", desc: "당 알코올 계열, Bamboo 연계 가능." },
